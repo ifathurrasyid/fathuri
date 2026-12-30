@@ -1,6 +1,258 @@
 [
   { "id": 9, "title": "WADIMOR: Inventory & POS System", "category": "Frontend Engineering", "styles": { "text": "text-white", "border": "hover:border-white/50", "pulse": "pulse-white", "shadow": "hover:shadow-[0_0_30px_#FFFFFF_inset]", "line": "via-white" }, "summary": "A full-stack inventory and point-of-sale web app for small shops, built as a five-person Universitas Terbuka capstone project with me as lead developer.", "techStack": ["React", "Node.js", "Express", "PostgreSQL", "Tailwind CSS", "Vercel"], "projectUrl": "https://github.com/ifathurrasyid/wadimor-capstone", "details": [{ "subtitle": "The Context", "content": "Small shops often record stock and sales by hand, which makes inventory hard to track and reports slow to prepare. WADIMOR brings inventory, checkout, and sales reports into one web app. Screens show demo data.", "image": "/wadimor/wadimor_dashboard.jpg", "gradient": "from-white/10 via-abyss to-abyss", "link": "https://wadimor-capstone.vercel.app", "linkText": "View Live App" }, { "subtitle": "The Features", "content": "Barcode checkout, printable invoices, sales reports, a stock audit trail, and role-based access for admins, cashiers, and customers.", "image": "/wadimor/wadimor_checkout.jpg", "gradient": "from-abyss via-white/5 to-abyss" }, { "subtitle": "The Engineering", "content": "Checkout uses database transactions and stock locking to prevent overselling, and prices are calculated on the server.", "image": "/wadimor/wadimor_invoice.jpg", "gradient": "from-abyss via-abyss to-white/10" }] },
   {
+    "id": 13,
+    "title": "Payroll Dashboard (In Progress)",
+    "category": "Business Intelligence",
+    "styles": {
+      "text": "text-purple-400",
+      "border": "hover:border-purple-500/50",
+      "pulse": "pulse-purple",
+      "shadow": "hover:shadow-[0_0_30px_#A855F7_inset]",
+      "line": "via-purple-500"
+    },
+    "summary": "A redesign of the payroll dashboard, bringing figures kept in a spreadsheet into one clear view for the payroll team. Internal project; screens are mock-ups with dummy data.",
+    "techStack": [
+      "Java",
+      "Spring MVC",
+      "JSP",
+      "Oracle",
+      "JavaScript",
+      "HR Analytics"
+    ],
+    "projectUrl": "#",
+    "details": [
+      {
+        "subtitle": "1. Labor Cost",
+        "content": "Compares planned and actual labor cost by month, so the payroll team can see where the two drift apart.",
+        "image": "/hr_systems/payroll_cost.png",
+        "gradient": "from-purple-500/10 via-abyss to-abyss"
+      },
+      {
+        "subtitle": "2. Pay Calendar",
+        "content": "Shows each pay run with its pay date and whether it has been closed. Wage profile and severance views are also part of the redesign.",
+        "image": "/hr_systems/payroll_calendar.png",
+        "gradient": "from-abyss via-purple-500/5 to-abyss"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Probation Workspace",
+    "category": "Process Automation",
+    "styles": {
+      "text": "text-neon-orange",
+      "border": "hover:border-neon-orange/50",
+      "pulse": "pulse-orange",
+      "shadow": "hover:shadow-[0_0_30px_#FF6600_inset]",
+      "line": "via-neon-orange"
+    },
+    "summary": "Moves probation reviews from paper forms to monthly online scoring, from assigning reviewers to the final result. Internal project; screens are mock-ups with dummy data.",
+    "techStack": [
+      "Java",
+      "Spring MVC",
+      "JSP",
+      "Oracle",
+      "MyBatis",
+      "HR Analytics"
+    ],
+    "projectUrl": "#",
+    "details": [
+      {
+        "subtitle": "1. Monthly Reviews",
+        "content": "Reviewers are assigned from the organization structure and score each employee every month. HR can see who is still waiting for a score.",
+        "image": "/hr_systems/probation_progress.png",
+        "gradient": "from-neon-orange/10 via-abyss to-abyss"
+      },
+      {
+        "subtitle": "2. Batch Scoring",
+        "content": "Leaders with many employees can apply shared scores to a selection, then adjust each person in the same table. Reminder emails go to reviewers with scores still due.",
+        "image": "/hr_systems/probation_batch.png",
+        "gradient": "from-abyss via-neon-orange/5 to-abyss"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "HR Monthly Report Dashboard",
+    "category": "Business Intelligence",
+    "styles": {
+      "text": "text-purple-400",
+      "border": "hover:border-purple-500/50",
+      "pulse": "pulse-purple",
+      "shadow": "hover:shadow-[0_0_30px_#A855F7_inset]",
+      "line": "via-purple-500"
+    },
+    "summary": "A monthly view of headcount, turnover, absence, training, overtime, and labor cost for HR reporting. Internal project; screens are mock-ups with dummy data.",
+    "techStack": [
+      "Java",
+      "Spring MVC",
+      "JSP",
+      "Oracle",
+      "JavaScript",
+      "HR Analytics"
+    ],
+    "projectUrl": "#",
+    "details": [
+      {
+        "subtitle": "1. Month-to-Month Comparison",
+        "content": "Puts any month beside the one before it, so changes stand out without preparing a separate report.",
+        "image": "/hr_systems/monthly_compare.png",
+        "gradient": "from-purple-500/10 via-abyss to-abyss"
+      },
+      {
+        "subtitle": "2. Organization Drill-Down",
+        "content": "Starts at company level and opens down to each unit, showing who joined, who left, and the net change.",
+        "image": "/hr_systems/monthly_drilldown.png",
+        "gradient": "from-abyss via-purple-500/5 to-abyss"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Management Dashboard",
+    "category": "Business Intelligence",
+    "styles": {
+      "text": "text-purple-400",
+      "border": "hover:border-purple-500/50",
+      "pulse": "pulse-purple",
+      "shadow": "hover:shadow-[0_0_30px_#A855F7_inset]",
+      "line": "via-purple-500"
+    },
+    "summary": "One dashboard for leaders covering workforce, labor, general affairs, and accounting. Built together with a colleague. Internal project; screens are mock-ups with dummy data.",
+    "techStack": [
+      "Java",
+      "Spring MVC",
+      "JSP",
+      "Oracle",
+      "ECharts",
+      "Data Visualization"
+    ],
+    "projectUrl": "#",
+    "details": [
+      {
+        "subtitle": "1. The Overview",
+        "content": "Brings the main figures from each area onto one page, with trends and department comparisons.",
+        "image": "/hr_systems/management_overview.png",
+        "gradient": "from-purple-500/10 via-abyss to-abyss"
+      },
+      {
+        "subtitle": "2. Four Areas",
+        "content": "Each area has its own page for a closer look, from headcount and grievances to repair tickets and financial ratios.",
+        "image": "/hr_systems/management_areas.png",
+        "gradient": "from-abyss via-purple-500/5 to-abyss"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Evaluation Results 2.0",
+    "category": "Business Intelligence",
+    "styles": {
+      "text": "text-purple-400",
+      "border": "hover:border-purple-500/50",
+      "pulse": "pulse-purple",
+      "shadow": "hover:shadow-[0_0_30px_#A855F7_inset]",
+      "line": "via-purple-500"
+    },
+    "summary": "An updated results page for monthly performance evaluations, with month-range filters and a formatted Excel export. Internal project; screens are mock-ups with dummy data.",
+    "techStack": [
+      "Java",
+      "Spring MVC",
+      "JSP",
+      "Oracle",
+      "Excel Export",
+      "HR Analytics"
+    ],
+    "projectUrl": "#",
+    "details": [
+      {
+        "subtitle": "1. Results Across Months",
+        "content": "Shows every monthly grade in the chosen range next to the average, ready to download as Excel.",
+        "image": "/hr_systems/evalresult_table.png",
+        "gradient": "from-purple-500/10 via-abyss to-abyss"
+      },
+      {
+        "subtitle": "2. Multiple Roles",
+        "content": "Some employees are graded in more than one role. Each role gets its own row, and an option keeps only the highest grade for each month.",
+        "image": "/hr_systems/evalresult_roles.png",
+        "gradient": "from-abyss via-purple-500/5 to-abyss"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Evaluation Management Update",
+    "category": "Process Automation",
+    "styles": {
+      "text": "text-neon-orange",
+      "border": "hover:border-neon-orange/50",
+      "pulse": "pulse-orange",
+      "shadow": "hover:shadow-[0_0_30px_#FF6600_inset]",
+      "line": "via-neon-orange"
+    },
+    "summary": "An update to performance evaluation that adds department summaries, grade targets, and an approval step for exceptions. Internal project; screens are mock-ups with dummy data.",
+    "techStack": [
+      "Java",
+      "Spring MVC",
+      "JSP",
+      "Oracle",
+      "JavaScript",
+      "HR Analytics"
+    ],
+    "projectUrl": "#",
+    "details": [
+      {
+        "subtitle": "1. Grade Distribution",
+        "content": "Compares the grades given in each department with the targets for that cycle.",
+        "image": "/hr_systems/evalmngt_distribution.png",
+        "gradient": "from-neon-orange/10 via-abyss to-abyss"
+      },
+      {
+        "subtitle": "2. Exception Requests",
+        "content": "When a department needs to go outside its targets, its head submits a reason and HR approves or returns it.",
+        "image": "/hr_systems/evalmngt_approval.png",
+        "gradient": "from-abyss via-neon-orange/5 to-abyss"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "ID Card Management (RFID)",
+    "category": "Process Automation",
+    "styles": {
+      "text": "text-neon-orange",
+      "border": "hover:border-neon-orange/50",
+      "pulse": "pulse-orange",
+      "shadow": "hover:shadow-[0_0_30px_#FF6600_inset]",
+      "line": "via-neon-orange"
+    },
+    "summary": "An update to the RFID card module that adds date and session filters and sends each team its own report. Internal project; screens are mock-ups with dummy data.",
+    "techStack": [
+      "Java",
+      "Spring MVC",
+      "JSP",
+      "Oracle",
+      "RFID",
+      "Email Reports"
+    ],
+    "projectUrl": "#",
+    "details": [
+      {
+        "subtitle": "1. Date and Session Filters",
+        "content": "Reports can start and end at a chosen session within a day, so each run covers exactly the cards it should.",
+        "image": "/hr_systems/idcard_filter.png",
+        "gradient": "from-neon-orange/10 via-abyss to-abyss"
+      },
+      {
+        "subtitle": "2. Reports by Recipient",
+        "content": "Each recipient group gets a report with only the information it needs.",
+        "image": "/hr_systems/idcard_reports.png",
+        "gradient": "from-abyss via-neon-orange/5 to-abyss"
+      }
+    ]
+  },
+  {
     "id": 1,
     "title": "HR Turnover Prediction (Flight Risk Engine)", 
     "category": "Predictive Analytics",
