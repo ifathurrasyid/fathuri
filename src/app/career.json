@@ -1,29 +1,54 @@
 [
   {
-    "id": "tkg",
-    "title": "HR Data Analyst",
+    "id": "tkg-hrio",
+    "title": "HR Information Operations (HRIO) Analyst",
     "company": "PT. TKG Taekwang Indonesia",
-    "period": "Nov 2024 - Present",
+    "period": "Aug 2026 - Present",
     "styles": { "glow": "hover:shadow-[0_0_30px_#00F0FF_inset]", "border": "border-cyan/30 hover:border-cyan", "text": "text-cyan" },
     "modalContent": [
-      "Spearheaded a centralised Metabase and SQL dashboard to consolidate HR, GA, Labour, and Finance metrics.",
-      "Orchestrated a new 360 review and performance management system, significantly reducing manual processing.",
-      "Conducted A/B testing to systematically evaluate and optimise key HR initiatives.",
-      "Automated Group Leader (GL) Pool selection using Python, objectively ranking candidates.",
-      "Engineered Python scripts to consolidate fragmented competency data for 2,500+ employees.",
-      "Built predictive models to forecast monthly absenteeism and analysed unique sickness patterns."
+      "Developed a probation management module in the company HR system (Java, Spring MVC, JSP, Oracle) that moves probation reviews from paper forms to monthly online scoring.",
+      "Built an evaluation results module for monthly performance management, with month-range filters and formatted Excel export.",
+      "Enhanced the HR Monthly Report Dashboard with month-to-month comparison and organization drill-downs.",
+      "Improved the RFID ID card module with date and session filters and separate reports for each recipient group.",
+      "Currently scoping an HR Analytics Hub for self-service dashboards and sick-leave forecasting."
+    ]
+  },
+  {
+    "id": "tkg-sp",
+    "title": "Strategic Planning Analyst",
+    "company": "PT. TKG Taekwang Indonesia",
+    "period": "Oct 2025 - Aug 2026",
+    "styles": { "glow": "hover:shadow-[0_0_30px_#00F0FF_inset]", "border": "border-cyan/30 hover:border-cyan", "text": "text-cyan" },
+    "modalContent": [
+      "Ran the performance management cycle end to end, from data preparation to final results for leadership sign-off.",
+      "Delivered Well-being Kaizen 2026, a PDCA problem-solving program on workplace health and respect, in three waves of 11-15 people.",
+      "Built a 360-degree succession assessment web app (FastAPI, PostgreSQL) in three languages, and automated 70+ individual result decks.",
+      "Automated competency and talent analysis in Python for 2,500+ employees, cutting the work from 8 days to 2 hours.",
+      "Automated the monthly HR report in PowerPoint, cutting preparation time from a full workweek to 5 minutes.",
+      "Co-developed a Laravel and MySQL operations system, contributing the Labor and Accounting modules and API endpoints."
+    ]
+  },
+  {
+    "id": "tkg",
+    "title": "Data Analyst",
+    "company": "PT. TKG Taekwang Indonesia",
+    "period": "Nov 2024 - Oct 2025",
+    "styles": { "glow": "hover:shadow-[0_0_30px_#00F0FF_inset]", "border": "border-cyan/30 hover:border-cyan", "text": "text-cyan" },
+    "modalContent": [
+      "Built an education data validation pipeline using the Kemendikdasmen API and fuzzy matching, reducing the work from 4 months with 2 people to 1 month with 1 person.",
+      "Designed a centralized Metabase and SQL dashboard unifying 50+ metrics across HR, GA, Labor, and Finance.",
+      "Built a monthly XGBoost absence forecast from 156,000+ sick-leave records, reaching 93% accuracy on total cases in an August 2025 backtest."
     ]
   },
   {
     "id": "mindrift",
-    "title": "Freelance AI Tutor",
+    "title": "Freelance AI Data Evaluator",
     "company": "Mindrift",
     "period": "Apr 2024 - Feb 2025",
     "styles": { "glow": "hover:shadow-[0_0_30px_#A855F7_inset]", "border": "border-purple-500/30 hover:border-purple-500", "text": "text-purple-400" },
     "modalContent": [
-      "Annotated complex datasets to ensure model alignment with strict ethical, safety, and helpfulness standards.",
-      "Validated AI credibility by rigorously cross-referencing generated answers against authoritative sources.",
-      "Benchmarked model performance against leading LLMs to provide actionable refinement feedback."
+      "Evaluated and benchmarked AI-generated outputs against leading LLMs for technical accuracy, logic, and safety, giving structured feedback for model refinement.",
+      "Verified AI responses against authoritative sources to reduce factual errors in data-heavy use cases."
     ]
   },
   {
@@ -33,9 +58,9 @@
     "period": "Apr 2023 - Jan 2024",
     "styles": { "glow": "hover:shadow-[0_0_30px_#FF003C_inset]", "border": "border-neon-red/30 hover:border-neon-red", "text": "text-neon-red" },
     "modalContent": [
-      "Consolidated fragmented HR data into a centralised database and designed interactive dashboards.",
-      "Automated Annual Assessments and Personality Profiling via advanced Excel tools, reducing evaluation time by 76.9%.",
-      "Enforced 100% data integrity across Attendance and Demographics through rigorous data cleaning protocols."
+      "Centralized scattered operational data and built Looker Studio and Google Sheets dashboards, giving leadership real-time visibility into core metrics.",
+      "Automated attendance evaluation in Excel for 3,000+ employees, shortening the process from 2 months to 3 weeks.",
+      "Analyzed absence and turnover data to identify department-level root causes and support retention strategies."
     ]
   },
   {
@@ -45,10 +70,8 @@
     "period": "Jan 2022 - Apr 2023",
     "styles": { "glow": "hover:shadow-[0_0_30px_#FF5E00_inset]", "border": "border-neon-orange/30 hover:border-neon-orange", "text": "text-neon-orange" },
     "modalContent": [
-      "Optimized component design to mitigate up to 70% of production errors through proactive design validation and technical troubleshooting.",
-      "Engineered precision jigs and measurement gauges to standardize assembly accuracy and streamline production workflows.",
-      "Managed centralized operational data for inventory control and resource distribution to ensure seamless production cycles.",
-      "Developed data-driven systems for department tool management and warehouse logistics to optimize resource availability."
+      "Optimized shoe component design workflows by introducing early validation protocols, cutting production errors by up to 70%.",
+      "Created jigs, alignment tools, and measurement gauges to standardize manufacturing accuracy across assembly lines."
     ]
   }
 ]
