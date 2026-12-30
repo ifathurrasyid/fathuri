@@ -113,7 +113,7 @@
     "styles": { "text": "text-emerald-400", "border": "hover:border-emerald-500/50", "pulse": "pulse-emerald", "shadow": "hover:shadow-[0_0_30px_#10B981_inset]", "line": "via-emerald-500" },
     "summary": "Investigated the true drivers of supermarket transaction values using T-Tests and Multiple Linear Regression, uncovering how omitted variable bias skewed initial membership performance metrics.",
     "techStack": ["Excel", "Statistical Modeling", "Multiple Linear Regression", "T-Test", "Retail Analytics"], 
-    "projectUrl": "/supermarket_sales/Supermarket_Transaction_Analysis.xlsx",
+    "projectUrl": "/supermarket_sales/Supermarket_Transaction_Analysis.xlsb",
     "details": [
       {
         "subtitle": "1. Data Cleansing & Validation",
@@ -226,6 +226,138 @@
         "content": "A high-performance, responsive digital terminal that serves as both a comprehensive archive for my analytics projects and a live technical demonstration of my front-end engineering capabilities.", 
         "image": "/portfolio_os/mobile_responsive.png",
         "gradient": "from-abyss via-abyss to-white/10" 
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "RFM Customer Segmentation",
+    "category": "Predictive Analytics",
+    "styles": {
+      "text": "text-cyan",
+      "border": "hover:border-cyan/50",
+      "pulse": "pulse-cyan",
+      "shadow": "hover:shadow-[0_0_30px_#00F0FF_inset]",
+      "line": "via-cyan"
+    },
+    "summary": "Groups retail customers by how recently, how often, and how much they buy, using K-Means clustering. Built on the public UCI Online Retail dataset; the charts here use dummy data.",
+    "techStack": [
+      "Python",
+      "Scikit-Learn",
+      "K-Means",
+      "Pandas",
+      "Plotly",
+      "Retail Analytics"
+    ],
+    "projectUrl": "https://github.com/ifathurrasyid/rfm-customer-segmentation",
+    "details": [
+      {
+        "subtitle": "1. Choosing the Clusters",
+        "content": "Spend is log-transformed and all three measures are scaled so none dominates the distance calculation. The elbow method and silhouette scores are then compared across cluster counts, which pointed to four segments.",
+        "image": "/rfm_segmentation/model_selection.png",
+        "gradient": "from-cyan/10 via-abyss to-abyss"
+      },
+      {
+        "subtitle": "2. The Segments in 3D",
+        "content": "Each point is one customer, placed by recency, frequency, and spend. The project includes an interactive version built with Plotly that you can rotate, zoom, and hover.",
+        "image": "/rfm_segmentation/segments_3d.png",
+        "gradient": "from-abyss via-cyan/5 to-abyss",
+        "link": "https://ifathurrasyid.github.io/rfm-customer-segmentation/3d_rfm_segmentation_matrix.html",
+        "linkText": "Open 3D View"
+      },
+      {
+        "subtitle": "3. From Segment to Action",
+        "content": "Each segment gets its own strategy: early access for Champions, win-back campaigns for At-Risk Whales, up-sell offers for Active Buyers, and low-cost drip emails for Lost Customers.",
+        "image": "/rfm_segmentation/segment_profiles.png",
+        "gradient": "from-abyss via-abyss to-cyan/10"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Cold Outreach Research Pipeline",
+    "category": "Process Automation",
+    "styles": {
+      "text": "text-neon-orange",
+      "border": "hover:border-neon-orange/50",
+      "pulse": "pulse-orange",
+      "shadow": "hover:shadow-[0_0_30px_#FF6600_inset]",
+      "line": "via-neon-orange"
+    },
+    "summary": "A Python pipeline that collects YouTube transcripts and LinkedIn posts from ten B2B outreach practitioners into consistent Markdown files. The examples here use dummy data.",
+    "techStack": [
+      "Python",
+      "yt-dlp",
+      "ETL",
+      "Regex",
+      "Jupyter",
+      "Markdown"
+    ],
+    "projectUrl": "https://github.com/ifathurrasyid/100hires-portfolio",
+    "details": [
+      {
+        "subtitle": "1. Extraction",
+        "content": "The first version was blocked by YouTube rate limits, so I rebuilt it on yt-dlp. It takes one video per practitioner and captures the title and upload date along with the captions.",
+        "image": "/outreach_etl/pipeline.png",
+        "gradient": "from-neon-orange/10 via-abyss to-abyss"
+      },
+      {
+        "subtitle": "2. LinkedIn Parsing",
+        "content": "Posts are pasted into one text file, then a parser splits them, reads the author and URL, and writes a separate file for each post.",
+        "image": "/outreach_etl/linkedin_parse.png",
+        "gradient": "from-abyss via-neon-orange/5 to-abyss"
+      },
+      {
+        "subtitle": "3. Consistent Output",
+        "content": "Every transcript is saved with its expert, upload date, and source link at the top, so the research can be checked later or passed to an LLM.",
+        "image": "/outreach_etl/transcript_output.png",
+        "gradient": "from-abyss via-abyss to-neon-orange/10"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "SQL Case Studies & Practice",
+    "category": "Business Intelligence",
+    "styles": {
+      "text": "text-purple-400",
+      "border": "hover:border-purple-500/50",
+      "pulse": "pulse-purple",
+      "shadow": "hover:shadow-[0_0_30px_#A855F7_inset]",
+      "line": "via-purple-500"
+    },
+    "summary": "PostgreSQL answers to five e-commerce business questions from the MySkill final project, plus my SQL practice logs. The results here come from running the queries on dummy data.",
+    "techStack": [
+      "PostgreSQL",
+      "SQL",
+      "CTEs",
+      "Window Functions",
+      "DBeaver",
+      "Retail Analytics"
+    ],
+    "projectUrl": "https://github.com/ifathurrasyid/FinPro-MySkill-SQL",
+    "details": [
+      {
+        "subtitle": "1. Category Growth",
+        "content": "Which categories grew between 2021 and 2022? A CTE pivots sales by year, then a CASE expression labels each category as increasing or decreasing.",
+        "image": "/sql_case_studies/category_growth.png",
+        "gradient": "from-purple-500/10 via-abyss to-abyss"
+      },
+      {
+        "subtitle": "2. Popular Payment Methods",
+        "content": "Which payment methods were used most in 2022? A window function ranks them by the number of unique valid orders.",
+        "image": "/sql_case_studies/payment_methods.png",
+        "gradient": "from-abyss via-purple-500/5 to-abyss",
+        "link": "https://github.com/ifathurrasyid/hackerrank",
+        "linkText": "HackerRank Log"
+      },
+      {
+        "subtitle": "3. Brand Ranking",
+        "content": "How do five electronics brands compare? Product names are matched to brands, including Apple product lines such as iPhone and MacBook, before the totals are ranked.",
+        "image": "/sql_case_studies/brand_ranking.png",
+        "gradient": "from-abyss via-abyss to-purple-500/10",
+        "link": "https://github.com/ifathurrasyid/datalemur",
+        "linkText": "DataLemur Log"
       }
     ]
   }
