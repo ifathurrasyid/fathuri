@@ -4,7 +4,7 @@
     "title": "HR Turnover Prediction (Flight Risk Engine)", 
     "category": "Predictive Analytics",
     "styles": { "text": "text-cyan", "border": "hover:border-cyan/50", "pulse": "pulse-cyan", "shadow": "hover:shadow-[0_0_30px_#00F0FF_inset]", "line": "via-cyan" },
-    "summary": "An XGBoost predictive engine identifying high-risk employees with ~70% recall. Features SHAP explainability to translate machine learning into actionable executive strategy.",
+    "summary": "An XGBoost predictive engine identifying high-risk employees with ~70% recall. Features SHAP explainability to translate machine learning into actionable executive strategy. Built on the public IBM HR dataset.",
     "techStack": ["Python", "XGBoost", "SHAP", "Scikit-Learn", "Pandas", "HR Analytics"], 
     "projectUrl": "https://github.com/ifathurrasyid/turnover_prediction_xgboost_SHAP",
     "details": [
