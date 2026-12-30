@@ -332,7 +332,7 @@ export default function Home() {
             <div className="space-y-6 text-stardust font-light leading-relaxed">
               {/* Updated Bio to the new version! */}
               <p>
-                I am a <strong className="font-medium text-starlight pulse-white">Data Analyst</strong> focused on turning complex operational friction into streamlined systems. By leveraging <strong className="font-medium text-starlight">SQL databases</strong>, <strong className="font-medium text-starlight">Python automation</strong>, <strong className="font-medium text-starlight">statistical modeling</strong>, and <strong className="font-medium text-starlight">interactive dashboards</strong>, I engineer scalable solutions that drive strategic decisions.
+                I am an <strong className="font-medium text-starlight pulse-white">HR Data Analyst</strong> focused on turning complex operational friction into streamlined systems. By leveraging <strong className="font-medium text-starlight">SQL databases</strong>, <strong className="font-medium text-starlight">Python automation</strong>, <strong className="font-medium text-starlight">statistical modeling</strong>, and <strong className="font-medium text-starlight">interactive dashboards</strong>, I engineer scalable solutions that drive strategic decisions.
                 </p>
               <p className="italic font-inter text-starlight/60">
                 Based in Subang. Translating data worldwide.
